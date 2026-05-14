@@ -1,0 +1,26 @@
+[0m
+[34m[1m  You can now view your Streamlit app in your browser.[0m
+[0m
+[34m  URL: [0m[1mhttp://0.0.0.0:5000[0m
+[0m
+2026-05-06 07:52:12.564 MediaFileHandler: Missing file d21bbed4d2c89e6bf56f33ad9a23d9f297365ee7dfb30a6b58d5e911.png
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/streamlit/runtime/memory_media_file_storage.py", line 140, in get_file
+    return self._files_by_id[file_id]
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+KeyError: 'd21bbed4d2c89e6bf56f33ad9a23d9f297365ee7dfb30a6b58d5e911'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/streamlit/web/server/media_file_handler.py", line 95, in validate_absolute_path
+    self._storage.get_file(absolute_path)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/streamlit/runtime/memory_media_file_storage.py", line 142, in get_file
+    raise MediaFileStorageError(
+streamlit.runtime.media_file_storage.MediaFileStorageError: Bad filename 'd21bbed4d2c89e6bf56f33ad9a23d9f297365ee7dfb30a6b58d5e911.png'. (No media file with id 'd21bbed4d2c89e6bf56f33ad9a23d9f297365ee7dfb30a6b58d5e911')
+2026-05-06 07:52:16.581 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+[34m  Stopping...[0m

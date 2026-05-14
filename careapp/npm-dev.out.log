@@ -1,0 +1,35 @@
+
+> dev
+> concurrently -k -n backend,frontend -c cyan,magenta "npm run dev:backend" "npm run dev:frontend"
+
+[backend] 
+[backend] > dev:backend
+[backend] > powershell -NoProfile -ExecutionPolicy Bypass -File .\\run-backend-dev.ps1
+[backend] 
+[frontend] 
+[frontend] > dev:frontend
+[frontend] > npm --prefix frontend run dev
+[frontend] 
+[frontend] 
+[frontend] > careapp-frontend@1.0.0 dev
+[frontend] > vite
+[frontend] 
+[frontend] Port 5173 is in use, trying another one...
+[frontend] 
+[frontend]   [32m[1mVITE[22m v7.3.2[39m  [2mready in [0m[1m1271[22m[2m[0m ms[22m
+[frontend] 
+[frontend]   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5174[22m/[39m
+[frontend]   [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.10:[1m5174[22m/[39m
+[backend] INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+[backend] INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+[backend] INFO  [alembic.runtime.migration] Will assume transactional DDL.
+[backend] INFO  [alembic.runtime.migration] Will assume transactional DDL.
+[backend] INFO:     Will watch for changes in these directories: ['C:\\Users\\ADMIN\\Downloads\\careflow_backup\\careflow\\careapp\\backend']
+[backend] INFO:     Uvicorn running on http://0.0.0.0:2020 (Press CTRL+C to quit)
+[backend] INFO:     Started reloader process [16188] using WatchFiles
+[backend] INFO:     Started server process [6156]
+[backend] INFO:     Waiting for application startup.
+[backend] INFO:     Application startup complete.
+[backend] npm run dev:backend exited with code 3221225786
+--> Sending SIGTERM to other processes..
+[frontend] npm run dev:frontend exited with code 3221225786

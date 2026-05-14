@@ -1,0 +1,61 @@
+[0m
+[34m[1m  You can now view your Streamlit app in your browser.[0m
+[0m
+[34m  URL: [0m[1mhttp://0.0.0.0:5000[0m
+[0m
+[SignalProcessor] Starting for the first time
+Subscribing to topic: /cfs1/+/publish (mid=1)
+Subscribing to topic: /cfs1/+/subscribe (mid=2)
+Subscribing to topic: /cfs2/+/publish (mid=3)
+Subscribing to topic: /cfs2/+/subscribe (mid=4)
+Subscribing to topic: /cfs3/+/publish (mid=5)
+Subscribing to topic: /cfs3/+/subscribe (mid=6)
+Subscribing to topic: /cfs10/+/publish (mid=7)
+Subscribing to topic: /cfs10/+/subscribe (mid=8)
+Subscribing to topic: /cfs11/+/publish (mid=9)
+Subscribing to topic: /cfs11/+/subscribe (mid=10)
+Subscribing to topic: /cfs12/+/publish (mid=11)
+Subscribing to topic: /cfs12/+/subscribe (mid=12)
+[MQTT SUBSCRIBE OK] Topic: /cfs1/+/publish, Granted QoS: 0
+[MQTT SUBSCRIBE OK] Topic: /cfs1/+/subscribe, Granted QoS: 0
+[MQTT SUBSCRIBE OK] Topic: /cfs2/+/publish, Granted QoS: 0
+[MQTT SUBSCRIBE OK] Topic: /cfs2/+/subscribe, Granted QoS: 0
+[MQTT SUBSCRIBE OK] Topic: /cfs3/+/publish, Granted QoS: 0
+[MQTT SUBSCRIBE OK] Topic: /cfs3/+/subscribe, Granted QoS: 0
+[MQTT SUBSCRIBE OK] Topic: /cfs10/+/publish, Granted QoS: 0
+[MQTT SUBSCRIBE OK] Topic: /cfs10/+/subscribe, Granted QoS: 0
+[MQTT SUBSCRIBE OK] Topic: /cfs11/+/publish, Granted QoS: 0
+[MQTT SUBSCRIBE OK] Topic: /cfs11/+/subscribe, Granted QoS: 0
+[MQTT SUBSCRIBE FAILED] Topic: /cfs12/+/publish, Reason code: 128
+[MQTT SUBSCRIBE FAILED] Topic: /cfs12/+/subscribe, Reason code: 128
+[SignalProcessor] Scheduler thread started
+[SignalProcessor] Started with callback-based signal storage and position scheduler
+2026-05-11 05:23:28.481 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+[SignalProcessor] Heartbeat - Signals: 0, Stored: 0, Positions: 0, Errors: 0
+2026-05-11 05:23:57.615 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+[SignalProcessor] Heartbeat - Signals: 0, Stored: 0, Positions: 0, Errors: 0
+[SignalProcessor] Heartbeat - Signals: 0, Stored: 0, Positions: 0, Errors: 0
+[SignalProcessor] Heartbeat - Signals: 0, Stored: 0, Positions: 0, Errors: 0
+[SignalProcessor] Heartbeat - Signals: 0, Stored: 0, Positions: 0, Errors: 0
+[SignalProcessor] Heartbeat - Signals: 0, Stored: 0, Positions: 0, Errors: 0
+[SignalProcessor] Heartbeat - Signals: 0, Stored: 0, Positions: 0, Errors: 0
+[SignalProcessor] Heartbeat - Signals: 0, Stored: 0, Positions: 0, Errors: 0
+[SignalProcessor] Heartbeat - Signals: 0, Stored: 0, Positions: 0, Errors: 0
+2026-05-11 05:28:21.210 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+[SignalProcessor] Heartbeat - Signals: 0, Stored: 0, Positions: 0, Errors: 0
+[SignalProcessor] Heartbeat - Signals: 0, Stored: 0, Positions: 0, Errors: 0
+[SignalProcessor] Heartbeat - Signals: 0, Stored: 0, Positions: 0, Errors: 0
+[SignalProcessor] Heartbeat - Signals: 0, Stored: 0, Positions: 0, Errors: 0
+[SignalProcessor] Heartbeat - Signals: 0, Stored: 0, Positions: 0, Errors: 0

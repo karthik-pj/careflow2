@@ -1,0 +1,2 @@
+"""CareApp backend package."""
+
